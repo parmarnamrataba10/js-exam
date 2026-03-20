@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calc</title>
+</head>
+<body>
+    <form id="form" method="post">
+<label for="num1">num1</label>
+<input type="number" id="num1" name="num1">
+<br>
+<br>
+<label for="num2">num2</label>
+<input type="number" id="num2" name="num2">
+<br><br>
+<input type="text" id="answer " readonly placeholder="answer">
+<br>
+<br>
+<button type="button" onclick="return plus();">+</button>
+<button type="button" onclick="return sub();">-</button>
+<button type="button" onclick="return mul();">*</button>
+<button type="button" onclick="return div();">/</button>
+
+
+    </form>
+    <script>
+       
+        function plus() {
+
+            var num1 = Number(form.num1.value);
+
+            var num2 = number(form.num2.value);
+             
+             var result=num1+num2;
+
+             form.answer.value=result;
+        }
+
+          function sub(){
+            var num1=Number(form.num1.value);
+            var num2=number(form.num2.value);
+             var result=num1-num2;
+
+             form.answer.value=result;
+        }
+
+          function mul(){
+            var num1=Number(form.num1.value);
+            var num2=number(form.num2.value);
+             var result=num1*num2;
+
+             form.answer.value=result;
+        }
+
+          function div(){
+            var num1=Number(form.num1.value);
+            var num2=number(form.num2.value);
+             var result=num1/num2;
+
+             form.answer.value=result;
+        }
+    </script>
+</body>
+</html>
